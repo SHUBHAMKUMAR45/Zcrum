@@ -14,7 +14,7 @@ Zcrum is a full stack project management application inspired by Jira, built wit
 
 1. **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/jira-clone.git
+    git clone  https://github.com/SHUBHAMKUMAR45/Zcrum.git
     cd jira-clone
     ```
 
